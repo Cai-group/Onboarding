@@ -19,7 +19,19 @@ For any questions regarding UFIT, go to their help center: https://support.rc.uf
 
 Introduction to Git and GitHub https://ufl.instructure.com/enroll/TWR9LR
 
-# IV. Wetlab techniques
+# IV. Bioinformatics training
+
+1. Basic bioinformatics (undergrad to entry-level grad): Intro to command line, passing fasta and genbank, BLAST
+
+https://widdowquinn.github.io/2018-03-06-ibioic/
+
+2. Evolutionary genomics (entry-level grad to medium-level grad)
+
+Classic phylogenomics, molecular evolution, population and speciation genomics
+
+https://evomics.org/workshops
+
+# V. Wetlab techniques
 
 Pippetting: https://www.youtube.com/watch?v=QGX490kuKjg
 
